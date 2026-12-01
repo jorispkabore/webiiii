@@ -27,6 +27,18 @@
             animation: fadeIn 2s ease-in-out;
         }
 
+        /* Clickable "JORIS'" link to the resume */
+        .resume-link {
+            color: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+        .resume-link:hover,
+        .resume-link:focus {
+            color: #ff6600;
+        }
+        
         .construction {
             font-size: 1.5rem;
             color: #ff6600;
@@ -80,7 +92,7 @@
 </head>
 <body>
     <div>
-        <h1>Joris' Site Under Construction</h1>
+        <h1><a class="resume-link" href="resume.html" target="_blank" rel="noopener noreferrer">Joris'</a> Site Under Construction</h1>
         <div class="construction">I am building something great!</div>
         <div class="loader"></div>
     </div>
